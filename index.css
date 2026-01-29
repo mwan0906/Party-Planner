@@ -1,0 +1,36 @@
+main {
+  display: flex;
+  justify-content: space-around;
+  gap: 10vw;
+}
+main > section {
+  flex: 1;
+}
+
+.lineup {
+  list-style: none;
+  display: grid;
+  gap: 1ch;
+}
+
+.lineup a {
+  color: unset;
+  text-decoration: unset;
+
+  display: block;
+  width: 100%;
+  border: 1px solid #eee;
+  border-radius: 0.25rem;
+  padding: 1ch;
+}
+
+.lineup a:hover {
+  background: #eee;
+}
+
+.selected a {
+  background: lightgray;
+}
+.selected a:hover {
+  background: darkgray;
+}
